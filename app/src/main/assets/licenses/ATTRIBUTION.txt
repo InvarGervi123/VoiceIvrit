@@ -1,0 +1,23 @@
+VoiceIvrit 0.1.0 — third-party software and models
+
+Speech recognition model: Zipformer2-66M streaming Hebrew
+Developed by Yakov Kolani (thewh1teagle); mirrored by ivrit.ai.
+https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he
+https://huggingface.co/thewh1teagle/zipformer2-66m-streaming-he
+Model revision: 0b00d14f8f0f84bd2cd3cbc5dfcea364a5be43d1
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The upstream int8 sherpa-onnx export is packaged unchanged.
+
+sherpa-onnx 2.0.4 — k2-fsa and contributors
+https://github.com/k2-fsa/sherpa-onnx
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.4
+Apache License, Version 2.0.
+
+ONNX Runtime — Microsoft and contributors
+https://github.com/microsoft/onnxruntime
+MIT License.
+
+Kotlin standard library 1.9.24 — JetBrains and contributors
+https://kotlinlang.org
+Apache License, Version 2.0.
