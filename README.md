@@ -83,17 +83,17 @@ The streaming recognizer can finalize speech *segments* after silence **without 
 
 ## 🛠️ Build from source
 
-**Requirements:** JDK 17+, Android SDK platform 35 and build-tools 35.0.0, Gradle wrapper, shell utilities (`curl`, `sha256sum`, `unzip`).
+**Requirements:** JDK 17+, Android SDK platform 35 and build-tools 35.0.0, Gradle 8.9 installed locally (the wrapper JAR is not checked in), shell utilities (`curl`, `sha256sum`, `unzip`).
 
 ```bash
 git clone https://github.com/InvarGervi123/VoiceIvrit.git
 cd VoiceIvrit
 
 # Download verified/pinned speech models and native dependencies
-./scripts/download-dependencies.sh
+bash scripts/download-dependencies.sh
 
 # Build with Gradle
-./gradlew assembleDebug
+gradle assembleDebug
 ```
 
 The source repository **intentionally excludes** the large model weights and binary runtime libraries. The download script retrieves exact versions and validates checksums in [`dependencies.sha256`](dependencies.sha256).
@@ -101,7 +101,7 @@ The source repository **intentionally excludes** the large model weights and bin
 An Android SDK-only alternative (used for the original development build):
 
 ```bash
-ANDROID_HOME=/path/to/android-sdk JAVA_HOME=/path/to/jdk17 ./scripts/build-apk.sh
+ANDROID_HOME=/path/to/android-sdk JAVA_HOME=/path/to/jdk17 bash scripts/build-apk.sh
 ```
 
 Output: `build/sdk/VoiceIvrit-0.1.0-arm64.apk`.
