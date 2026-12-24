@@ -1,0 +1,9 @@
+.gradle/
+build/
+app/build/
+local.properties
+app/libs/*.aar
+app/libs/*.jar
+app/src/main/assets/model/*.onnx
+app/src/main/assets/model/tokens.txt
+*.keystore
